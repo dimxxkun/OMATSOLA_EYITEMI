@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useId, useState } from "react";
 import { Badge } from "@/components/ui/badge";
 import { Briefcase, Award, CheckCircle2, ChevronDown, ChevronUp } from "lucide-react";
 import { FadeIn } from "@/components/animations/fade-in";
@@ -12,11 +12,13 @@ interface ExperienceItem {
   company: string;
   location: string;
   period: string;
+  resultsPeriod?: string;
   achievements: string[];
 }
 
 function ExperienceCard({ exp }: { exp: ExperienceItem }) {
   const [expanded, setExpanded] = useState(false);
+  const achievementsId = useId();
   const hasMore = exp.achievements.length > 3;
   const displayedAchievements = expanded ? exp.achievements : exp.achievements.slice(0, 3);
 
@@ -37,7 +39,13 @@ function ExperienceCard({ exp }: { exp: ExperienceItem }) {
         </Badge>
       </div>
 
-      <ul className="space-y-2.5 sm:space-y-3">
+      {exp.resultsPeriod && (
+        <p className="text-xs sm:text-sm leading-relaxed text-muted-foreground">
+          {exp.resultsPeriod}
+        </p>
+      )}
+
+      <ul id={achievementsId} className="space-y-2.5 sm:space-y-3">
         {displayedAchievements.map((achievement, idx) => (
           <li key={idx} className="text-muted-foreground text-xs sm:text-base leading-relaxed flex items-start gap-2.5 sm:gap-3">
             <CheckCircle2 className="h-4 w-4 text-primary mt-0.5 flex-shrink-0" />
@@ -48,8 +56,11 @@ function ExperienceCard({ exp }: { exp: ExperienceItem }) {
 
       {hasMore && (
         <button
+          type="button"
           onClick={() => setExpanded(!expanded)}
-          className="inline-flex items-center gap-1.5 text-xs font-bold text-primary hover:underline pt-1 focus:outline-none"
+          aria-expanded={expanded}
+          aria-controls={achievementsId}
+          className="inline-flex items-center gap-1.5 text-xs font-bold text-primary hover:underline pt-1 rounded-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 focus-visible:ring-offset-background"
         >
           {expanded ? (
             <>
@@ -57,7 +68,7 @@ function ExperienceCard({ exp }: { exp: ExperienceItem }) {
             </>
           ) : (
             <>
-              Show {exp.achievements.length - 3} More Responsibilities <ChevronDown className="h-3.5 w-3.5" />
+              Show {exp.achievements.length - 3} More Highlights <ChevronDown className="h-3.5 w-3.5" />
             </>
           )}
         </button>
@@ -69,25 +80,31 @@ function ExperienceCard({ exp }: { exp: ExperienceItem }) {
 export function Experience() {
   const workExperience: ExperienceItem[] = [
     {
-      title: "Social Media Manager",
-      company: "Stay Collection",
+      title: "Social Media Growth Manager",
+      company: "The Stay Collection by About Partners",
       location: "UK (Remote)",
       period: "2026 – Present",
+      resultsPeriod: "Results: 1 Apr–22 Nov 2026 on LinkedIn; 1 Apr–23 Nov 2026 on Instagram and Facebook. November is a partial month.",
       achievements: [
-        "Leads digital communications and social media strategy for Stay Collection, elevating brand presence and hospitality storytelling across core channels",
-        "Curates and executes high-converting promotional content calendars, guest engagement campaigns, and luxury brand aesthetics",
-        "Leverages social media analytics to optimize posting frequencies, audience interaction, and direct booking conversions",
+        "Manages LinkedIn, Instagram and Facebook content and performance reporting for a hospitality brand, combining document carousels, reels and paid campaigns",
+        "Published 139 LinkedIn posts generating 9,065 impressions and 2,080 clicks, with a 28.6% engagement rate; the Page grew from 34 to 91 followers",
+        "Supported Meta campaigns that recorded 594,482 Instagram views and 504,371 Facebook views, with paid delivery driving most of the activity",
+        "Reported 10,100 Instagram link taps and 18,996 Facebook link clicks across paid and organic activity",
+        "Tracked 1,255 new Instagram follows before unfollows and used platform analytics to recommend content, audience-growth and conversion-tracking improvements",
       ],
     },
     {
       title: "Social Media Growth Manager",
-      company: "About Partners",
+      company: "About Partners (APLBC Global)",
       location: "UK (Remote)",
       period: "2026",
+      resultsPeriod: "Results: 1 Apr–22 Nov 2026 on LinkedIn; 1 Apr–23 Nov 2026 on Instagram and Facebook. November is a partial month.",
       achievements: [
-        "Spearheaded multi-channel social media growth initiatives and targeted audience acquisition campaigns for About Partners",
-        "Designed and implemented strategic digital calendars and content workflows to maximize brand reach and organic follower growth",
-        "Tracked and analyzed key performance indicators (KPIs) to continuously optimize campaign messaging, engagement, and conversion ROI",
+        "Managed content and performance reporting across LinkedIn, Instagram and Facebook, using audience insights to refine hospitality storytelling and publishing plans",
+        "Published 92 LinkedIn posts generating 14,476 impressions and 1,249 clicks, adding 102 followers and achieving a 12.2% engagement rate",
+        "Increased average monthly LinkedIn impressions by 33% and clicks to 2.3 times the December 2025–March 2026 baseline",
+        "Identified document carousels as the strongest LinkedIn format, averaging 36.5% engagement compared with 7.3% for single-image posts",
+        "Produced channel reports using Meta Business Suite and LinkedIn Page Analytics, distinguishing paid delivery from organic performance to guide the next content plan",
       ],
     },
     {
