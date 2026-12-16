@@ -20,6 +20,7 @@ export function Contact() {
   }>({});
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [submitStatus, setSubmitStatus] = useState<"idle" | "success" | "error">("idle");
+  const [submitError, setSubmitError] = useState("");
 
   const validateForm = () => {
     const newErrors: typeof errors = {};
@@ -71,6 +72,7 @@ export function Contact() {
     
     setIsSubmitting(true);
     setSubmitStatus("idle");
+    setSubmitError("");
     setErrors({});
 
     try {
@@ -87,12 +89,14 @@ export function Contact() {
         setFormData({ name: "", email: "", message: "" });
         setTimeout(() => setSubmitStatus("idle"), 5000);
       } else {
+        setSubmitError(response.status === 503
+          ? "The contact form is temporarily unavailable. Your message has not been sent."
+          : "Your message could not be sent. Please try again.");
         setSubmitStatus("error");
-        setTimeout(() => setSubmitStatus("idle"), 5000);
       }
     } catch {
+      setSubmitError("Your message could not be sent. Please try again.");
       setSubmitStatus("error");
-      setTimeout(() => setSubmitStatus("idle"), 5000);
     } finally {
       setIsSubmitting(false);
     }
@@ -277,15 +281,20 @@ export function Contact() {
                 </div>
 
                 {submitStatus === "success" && (
-                  <div className="p-4 rounded-2xl bg-green-500/10 border border-green-500/20 text-green-600 dark:text-green-400 flex items-center gap-2">
+                  <div role="status" className="p-4 rounded-2xl bg-green-500/10 border border-green-500/20 text-green-600 dark:text-green-400 flex items-center gap-2">
                     <CheckCircle2 className="h-5 w-5 flex-shrink-0" />
                     <p className="text-xs font-semibold">Message sent successfully! I&apos;ll get back to you soon.</p>
                   </div>
                 )}
                 {submitStatus === "error" && (
-                  <div className="p-4 rounded-2xl bg-red-500/10 border border-red-500/20 text-red-600 dark:text-red-400 flex items-center gap-2">
+                  <div role="alert" className="p-4 rounded-2xl bg-red-500/10 border border-red-500/20 text-red-600 dark:text-red-400 flex items-center gap-2">
                     <AlertCircle className="h-5 w-5 flex-shrink-0" />
-                    <p className="text-xs font-semibold">Something went wrong. Please try again or email directly.</p>
+                    <p className="text-xs font-semibold">
+                      {submitError}{" "}
+                      <a href="mailto:omatsolaeyitemi315@gmail.com" className="underline underline-offset-2">
+                        Email me directly
+                      </a>.
+                    </p>
                   </div>
                 )}
 

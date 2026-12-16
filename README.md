@@ -105,8 +105,15 @@ The contact form uses Resend to send emails. To enable it:
    RESEND_API_KEY=re_your_api_key_here
    ```
 4. For production (Vercel), add the `RESEND_API_KEY` environment variable in your Vercel project settings
+5. Set `RESEND_FROM_EMAIL` to an address on your verified Resend domain, such as `Portfolio Contact <contact@yourdomain.com>`.
 
-**Note:** Without the API key, the form will still work but won't send emails. You can also use alternative services like SendGrid, Nodemailer, or EmailJS.
+**Note:** Without the API key, the contact endpoint returns HTTP 503. The form tells visitors their message was not sent, keeps their text, and offers a direct email link. A success response is returned only after the email provider accepts the request. Verify delivery to the recipient inbox after configuring production email.
+
+### Website Domain
+
+The shared URL in `lib/site.ts` defaults to the live site, `https://omatsola-eyitemi.vercel.app`. Metadata, the sitemap, and robots.txt all use this setting.
+
+To use a custom domain, connect it in Vercel and verify that it works, then set `NEXT_PUBLIC_SITE_URL` to its full HTTPS URL and redeploy. Otherwise, leave this variable unset to use the default.
 
 ## Deployment
 

@@ -48,27 +48,22 @@
 
 ## ⚠️ Before Deploying to Production
 
-### 1. Update Domain URLs
-Update the following files with your actual Vercel domain:
+### 1. Confirm the Website Domain
+`lib/site.ts` provides one URL for metadata, sitemap.xml and robots.txt. It defaults to the working production address, `https://omatsola-eyitemi.vercel.app`.
 
-**File: `app/layout.tsx`**
-- Line 34: Update `url: "https://omatsolaeyitemi.com"` with your actual domain
-
-**File: `app/sitemap.ts`**
-- Line 4: Update `baseUrl = "https://omatsolaeyitemi.com"` with your actual domain
-
-**File: `app/robots.ts`**
-- Line 10: Update `sitemap: "https://omatsolaeyitemi.com/sitemap.xml"` with your actual domain
+- Leave `NEXT_PUBLIC_SITE_URL` unset to use the default.
+- For a custom domain, connect and verify the domain first, then set `NEXT_PUBLIC_SITE_URL` to its full HTTPS URL and redeploy.
+- Check that sitemap.xml and robots.txt reference the working production domain.
 
 ### 2. Configure Resend Email
-**File: `app/api/contact/route.ts`**
-- Line 49: Update `from: "Portfolio Contact <onboarding@resend.dev>"` 
-  - Replace with your verified domain email (e.g., `"Portfolio Contact <contact@yourdomain.com>"`)
-  - You need to verify your domain in Resend dashboard first
+- Verify the sender domain in the Resend dashboard.
+- Set `RESEND_FROM_EMAIL` in Vercel to the verified sender (e.g., `"Portfolio Contact <contact@yourdomain.com>"`). No code edit is required.
 
 ### 3. Environment Variables (Vercel)
-Add the following environment variable in Vercel project settings:
+Add the following environment variables in Vercel project settings:
 - `RESEND_API_KEY` - Your Resend API key
+- `RESEND_FROM_EMAIL` - Your verified sender address
+- `NEXT_PUBLIC_SITE_URL` - Optional custom domain override
 
 ### 4. Test Build
 Run the following commands to ensure the build succeeds:
@@ -81,6 +76,7 @@ npm start
 - Test the contact form after deployment
 - Ensure emails are being sent successfully
 - Check spam folder if emails aren't received
+- With `RESEND_API_KEY` unset in a local test, confirm HTTP 503 and an error message, with the visitor's form text retained. No email is sent in this case.
 
 ### 6. Performance Testing
 - Run Lighthouse audit
@@ -117,10 +113,10 @@ npm start
 
 1. Push code to GitHub
 2. Import repository in Vercel
-3. Add `RESEND_API_KEY` environment variable
-4. Update domain URLs in code (or use environment variables)
+3. Add `RESEND_API_KEY` and `RESEND_FROM_EMAIL` environment variables
+4. Use the default production URL or configure `NEXT_PUBLIC_SITE_URL`
 5. Deploy
 6. Test all functionality
-7. Update domain URLs if using custom domain
+7. Update `NEXT_PUBLIC_SITE_URL` and redeploy if switching to a working custom domain
 8. Submit sitemap to search engines
 

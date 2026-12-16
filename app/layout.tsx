@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
 import { ThemeProvider } from "@/components/theme/theme-provider";
+import { siteUrl } from "@/lib/site";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -18,7 +19,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL || "https://omatsolaeyitemi.com"),
+  metadataBase: new URL(siteUrl),
   title: "Omatsola Eyitemi - Media & Communications Specialist",
   description: "Media & Communications Specialist | Broadcast Production | Social Media Strategist | Content Development & Audience Engagement",
   keywords: [
@@ -44,7 +45,7 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     locale: "en_US",
-    url: process.env.NEXT_PUBLIC_SITE_URL || "https://omatsolaeyitemi.com",
+    url: siteUrl,
     title: "Omatsola Eyitemi - Media & Communications Specialist",
     description: "Media & Communications Specialist | Broadcast Production | Social Media Strategist | Content Development & Audience Engagement",
     siteName: "Omatsola Eyitemi Portfolio",

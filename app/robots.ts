@@ -1,4 +1,5 @@
 import { MetadataRoute } from "next";
+import { siteUrl } from "@/lib/site";
 
 export default function robots(): MetadataRoute.Robots {
   return {
@@ -7,7 +8,7 @@ export default function robots(): MetadataRoute.Robots {
       allow: "/",
       disallow: ["/api/"],
     },
-    sitemap: "https://omatsolaeyitemi.com/sitemap.xml", // Update with your actual domain
+    sitemap: `${siteUrl}/sitemap.xml`,
   };
 }
 

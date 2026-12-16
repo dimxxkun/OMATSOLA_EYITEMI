@@ -35,12 +35,12 @@ export async function POST(request: NextRequest) {
     }
 
     // Check if Resend API key is configured
-    const resendApiKey = process.env.RESEND_API_KEY;
+    const resendApiKey = process.env.RESEND_API_KEY?.trim();
     if (!resendApiKey) {
       console.warn("RESEND_API_KEY is not configured. Email functionality is disabled.");
       return NextResponse.json(
-        { message: "Message received. Email service is not configured." },
-        { status: 200 }
+        { error: "The contact form is temporarily unavailable. Please email directly." },
+        { status: 503 }
       );
     }
 
