@@ -37,9 +37,9 @@ Source: *The Stay Collection Analytics Report, April–November 2026*.
 
 - LinkedIn results cover 1 April–22 November 2026; Meta results cover
   1 April–23 November 2026. November is a partial month.
-- The reports establish a performance window, not an employment end date.
-  The existing employment periods and locations were retained: The Stay
-  Collection is listed as 2026–Present, and About Partners as 2026, both UK (Remote).
+- The portfolio maintainer confirmed that the work with The Stay Collection
+  and About Partners ended in December 2026. Both entries retain the 2026
+  start year and UK (Remote) location. The reports cover only the results above.
 - The Stay Collection role title was aligned with the report cover.
 - The existing card layout and three-highlight preview were retained. Further
   results use the same expandable list, with an accessible state and focus ring.

@@ -78,15 +78,16 @@ function ExperienceCard({ exp }: { exp: ExperienceItem }) {
 }
 
 export function Experience() {
+  const aboutPartnersPeriod = "2026 – December 2026";
   const workExperience: ExperienceItem[] = [
     {
       title: "Social Media Growth Manager",
       company: "The Stay Collection by About Partners",
       location: "UK (Remote)",
-      period: "2026 – Present",
+      period: aboutPartnersPeriod,
       resultsPeriod: "Results: 1 Apr–22 Nov 2026 on LinkedIn; 1 Apr–23 Nov 2026 on Instagram and Facebook. November is a partial month.",
       achievements: [
-        "Manages LinkedIn, Instagram and Facebook content and performance reporting for a hospitality brand, combining document carousels, reels and paid campaigns",
+        "Managed LinkedIn, Instagram and Facebook content and performance reporting for a hospitality brand, combining document carousels, reels and paid campaigns",
         "Published 139 LinkedIn posts generating 9,065 impressions and 2,080 clicks, with a 28.6% engagement rate; the Page grew from 34 to 91 followers",
         "Supported Meta campaigns that recorded 594,482 Instagram views and 504,371 Facebook views, with paid delivery driving most of the activity",
         "Reported 10,100 Instagram link taps and 18,996 Facebook link clicks across paid and organic activity",
@@ -97,7 +98,7 @@ export function Experience() {
       title: "Social Media Growth Manager",
       company: "About Partners (APLBC Global)",
       location: "UK (Remote)",
-      period: "2026",
+      period: aboutPartnersPeriod,
       resultsPeriod: "Results: 1 Apr–22 Nov 2026 on LinkedIn; 1 Apr–23 Nov 2026 on Instagram and Facebook. November is a partial month.",
       achievements: [
         "Managed content and performance reporting across LinkedIn, Instagram and Facebook, using audience insights to refine hospitality storytelling and publishing plans",
