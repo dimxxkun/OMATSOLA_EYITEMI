@@ -109,9 +109,9 @@ export function Experience() {
       ],
     },
     {
-      title: "Founder & Creative Director / Social Media Lead",
+      title: "Founder, Creative Director & Social Media Lead",
       company: "The Movie Nerd TV",
-      location: "Remote (Lagos)",
+      location: "Lagos, Nigeria (Remote)",
       period: "2022 – Present",
       achievements: [
         "Founded and built The Movie Nerd TV, a digital entertainment brand focused on movie reviews, film culture commentary, and cinematic storytelling, growing to 51,000+ Instagram followers",
@@ -125,7 +125,7 @@ export function Experience() {
       ],
     },
     {
-      title: "Intern",
+      title: "Production Intern",
       company: "Nigerian Television Authority (NYSC)",
       location: "Ibadan Zonal Center, Oyo State",
       period: "2024 – 2025",
@@ -165,7 +165,7 @@ export function Experience() {
       ],
     },
     {
-      title: "Intern",
+      title: "Radio Production Intern",
       company: "Vibes FM 97.3",
       location: "Benin City, Edo State",
       period: "2021 – 2022",

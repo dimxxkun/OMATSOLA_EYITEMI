@@ -7,51 +7,52 @@ import { SectionHeader } from "@/components/layout/section-header";
 import { motion } from "framer-motion";
 
 export function Achievement() {
+  const acedxTradesPeriod = "2023 – 2024";
   const achievements = [
     {
       title: "Instagram Growth Achievement",
-      description: "Grew 'TheMovieNerdTV' Instagram page to 51,000+ followers, increasing community engagement through consistent posting, audience insight analysis, and trend-based content strategy.",
-      year: "2023 - Present",
+      description: "Founded The Movie Nerd TV and grew its Instagram audience to more than 51,000 followers with film reviews and live discussions.",
+      year: "2022 – Present",
     },
     {
       title: "Community Management Excellence",
-      description: "Managed social media communities exceeding 5,000+ active participants across Telegram and WhatsApp, promoting healthy engagement, real-time discussions, and brand loyalty.",
-      year: "2023 - Present",
+      description: "Managed Telegram and WhatsApp communities with more than 5,000 active members at AcedxTrades.",
+      year: acedxTradesPeriod,
     },
     {
-      title: "Engagement Rate Growth",
-      description: "Increased social media engagement rates by up to 60% through structured weekly content calendars, interactive discussions, and platform-specific storytelling techniques.",
-      year: "2023 - Present",
+      title: "Social Media Engagement",
+      description: "Increased engagement at AcedxTrades by 60% with weekly content calendars featuring market updates and trading tips.",
+      year: acedxTradesPeriod,
     },
     {
       title: "Live Series Success",
-      description: "Developed and hosted Instagram Live series with over 1,000+ recurring viewers, successfully boosting brand visibility, audience retention, and topical authority.",
-      year: "2023 - Present",
+      description: "Launched “Trader’s Mindset Mondays” on Instagram Live for AcedxTrades, attracting more than 1,000 viewers per session.",
+      year: acedxTradesPeriod,
     },
     {
       title: "Course Enrollment Growth",
-      description: "Enhanced course and program sign-ups by 30% through targeted promotional campaigns and collaborative content with educational/training teams.",
-      year: "2023 - Present",
+      description: "Promoted webinars and masterclasses with the AcedxTrades training team, helping increase course sign-ups by 30%.",
+      year: acedxTradesPeriod,
     },
     {
       title: "Multi-Format Content Creation",
       description: "Created content across multiple formats including video scripts, short-form reviews, infographics, promos, and live session concepts, strengthening brand voice and audience relatability.",
-      year: "2022 - Present",
+      year: "2022 – Present",
     },
     {
       title: "Cross-Industry Brand Communication",
       description: "Led brand communication strategies for organizations across broadcasting, entertainment, lifestyle, and fintech/trading communities in both remote and in-studio environments.",
-      year: "2021 - Present",
+      year: "2021 – Present",
     },
     {
       title: "Production Workflow Support",
       description: "Supported on-air TV and radio production workflows, participating in scripting, live studio assistance, production scheduling, guest coordination, and promo material development.",
-      year: "2021-2025",
+      year: "2021 – 2025",
     },
     {
       title: "High Response Rate Excellence",
-      description: "Maintained a high response rate (95%+) across digital platforms, improving audience satisfaction and brand trust.",
-      year: "2022 - Present",
+      description: "Maintained a 95% response rate to direct messages and comments on social media at AcedxTrades.",
+      year: acedxTradesPeriod,
     },
   ];
 

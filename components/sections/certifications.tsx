@@ -8,7 +8,7 @@ import { motion } from "framer-motion";
 export function Certifications() {
   const certifications = [
     {
-      name: "B.Sc Copywriting",
+      name: "B.Sc. Copywriting",
       issuer: "COC",
       year: "2024",
       description: "Certificate of Completion in Professional Copywriting, demonstrating expertise in creating high-converting written content across multi-channel media.",
