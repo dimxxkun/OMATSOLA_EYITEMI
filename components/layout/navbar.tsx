@@ -2,6 +2,7 @@
 
 import { useState, useEffect } from "react";
 import { Button } from "@/components/ui/button";
+import { cvPath } from "@/lib/site";
 import { Download, Menu, X } from "lucide-react";
 import { ThemeToggle } from "@/components/theme/theme-toggle";
 import { motion, AnimatePresence } from "framer-motion";
@@ -67,13 +68,6 @@ export function Navbar() {
     }
   };
 
-  const downloadCV = () => {
-    window.open(
-      "https://drive.google.com/uc?export=download&id=113_POijTQjOWuOOI3cmw0AMcwuZziP5S",
-      "_blank"
-    );
-  };
-
   return (
     <header className="fixed top-4 left-0 right-0 z-50 flex justify-center px-4 pointer-events-none">
       <nav className="pointer-events-auto bg-background/90 dark:bg-background/95 backdrop-blur-2xl border border-border/60 rounded-full px-4 sm:px-6 py-2.5 shadow-2xl transition-all duration-300 max-w-6xl w-full flex items-center justify-between gap-2 sm:gap-4">
@@ -120,14 +114,16 @@ export function Navbar() {
         <div className="flex items-center gap-2 shrink-0">
           <ThemeToggle />
           <Button
-            onClick={downloadCV}
+            asChild
             variant="default"
             size="sm"
             className="rounded-full gap-1.5 text-xs font-semibold px-4 shadow-sm bg-blue-600 hover:bg-blue-700 text-white dark:bg-primary dark:hover:bg-primary/90 transition-all"
           >
-            <Download className="h-3.5 w-3.5" />
-            <span className="hidden sm:inline">Download CV</span>
-            <span className="sm:hidden">CV</span>
+            <a href={cvPath} download aria-label="Download CV">
+              <Download className="h-3.5 w-3.5" />
+              <span className="hidden sm:inline">Download CV</span>
+              <span className="sm:hidden">CV</span>
+            </a>
           </Button>
 
           {/* Mobile Menu Button */}

@@ -2,18 +2,12 @@
 
 import Image from "next/image";
 import { Button } from "@/components/ui/button";
+import { cvPath } from "@/lib/site";
 import { Download, ArrowDown } from "lucide-react";
 import { FadeIn } from "@/components/animations/fade-in";
 import { motion } from "framer-motion";
 
 export function Hero() {
-  const downloadCV = () => {
-    window.open(
-      "https://drive.google.com/uc?export=download&id=113_POijTQjOWuOOI3cmw0AMcwuZziP5S",
-      "_blank"
-    );
-  };
-
   const scrollToAbout = () => {
     const element = document.getElementById("about");
     if (element) {
@@ -65,12 +59,14 @@ export function Hero() {
               <div className="flex flex-col sm:flex-row gap-3.5 justify-center md:justify-start pt-2">
                 <motion.div whileHover={{ scale: 1.03 }} whileTap={{ scale: 0.98 }}>
                   <Button
-                    onClick={downloadCV}
+                    asChild
                     size="lg"
                     className="w-full sm:w-auto rounded-full px-7 py-6 text-sm font-semibold shadow-lg shadow-primary/20 gap-2"
                   >
-                    <Download className="h-4 w-4" />
-                    Download CV
+                    <a href={cvPath} download>
+                      <Download className="h-4 w-4" />
+                      Download CV
+                    </a>
                   </Button>
                 </motion.div>
 

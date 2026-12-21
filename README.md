@@ -83,11 +83,7 @@ portfolio/
 
 ### CV Download Link
 
-The CV download link is configured in:
-- `components/navbar.tsx` (navbar button)
-- `components/sections/hero.tsx` (hero section button)
-
-Update the Google Drive link ID in both files if needed.
+The navigation bar and hero download the same PDF. To publish an updated CV, replace `public/Omatsola-Eyitemi-CV.pdf` and redeploy. If the filename changes, update `cvPath` in `lib/site.ts`.
 
 ### Images
 
