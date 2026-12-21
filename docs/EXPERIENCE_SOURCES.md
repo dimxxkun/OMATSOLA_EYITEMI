@@ -26,7 +26,7 @@ Source: *The Stay Collection Analytics Report, April–November 2026*.
 
 - Page 1 establishes the report author, role title and full brand name.
 - Pages 5–6 report 139 LinkedIn posts, 9,065 impressions, 2,080 clicks,
-  a 28.6% engagement rate, and follower growth from 34 to 91.
+  and a 28.6% engagement rate.
 - Page 12 reports 594,482 Instagram views, 10,100 link taps and 1,255 new follows.
 - Page 18 reports 504,371 Facebook views and 18,996 link clicks.
 - Pages 15, 21–24 explain the importance of paid campaigns and the next-quarter
@@ -38,8 +38,8 @@ Source: *The Stay Collection Analytics Report, April–November 2026*.
 - LinkedIn results cover 1 April–22 November 2026; Meta results cover
   1 April–23 November 2026. November is a partial month.
 - The portfolio maintainer confirmed that the work with The Stay Collection
-  and About Partners ended in December 2026. Both entries retain the 2026
-  start year and UK (Remote) location. The reports cover only the results above.
+  and About Partners ran from March 2026 to December 2026. Both roles were
+  remote positions based in the UK.
 - The Stay Collection role title was aligned with the report cover.
 - The existing card layout and three-highlight preview were retained. Further
   results use the same expandable list, with an accessible state and focus ring.

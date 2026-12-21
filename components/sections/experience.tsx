@@ -78,7 +78,7 @@ function ExperienceCard({ exp }: { exp: ExperienceItem }) {
 }
 
 export function Experience() {
-  const aboutPartnersPeriod = "2026 – December 2026";
+  const aboutPartnersPeriod = "March 2026 – December 2026";
   const workExperience: ExperienceItem[] = [
     {
       title: "Social Media Growth Manager",
@@ -88,7 +88,7 @@ export function Experience() {
       resultsPeriod: "Results: 1 Apr–22 Nov 2026 on LinkedIn; 1 Apr–23 Nov 2026 on Instagram and Facebook. November is a partial month.",
       achievements: [
         "Managed LinkedIn, Instagram and Facebook content and performance reporting for a hospitality brand, combining document carousels, reels and paid campaigns",
-        "Published 139 LinkedIn posts generating 9,065 impressions and 2,080 clicks, with a 28.6% engagement rate; the Page grew from 34 to 91 followers",
+        "Published 139 LinkedIn posts generating 9,065 impressions and 2,080 clicks, with a 28.6% engagement rate",
         "Supported Meta campaigns that recorded 594,482 Instagram views and 504,371 Facebook views, with paid delivery driving most of the activity",
         "Reported 10,100 Instagram link taps and 18,996 Facebook link clicks across paid and organic activity",
         "Tracked 1,255 new Instagram follows before unfollows and used platform analytics to recommend content, audience-growth and conversion-tracking improvements",
