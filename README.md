@@ -87,8 +87,10 @@ The navigation bar and hero download the same PDF. To publish an updated CV, rep
 
 ### Images
 
-- Profile picture: `public/TEMI-PICTURE.jpg`
-- Project/Achievement images: All other JPG files in `public/`
+- Profile picture: `public/images/profile/TEMI-PICTURE.jpg` (square)
+- Social preview: `public/images/profile/omatsola-eyitemi-preview.jpg` (1200 × 630)
+- Browser and Apple icons: `app/favicon.ico`, `app/icon.png` and `app/apple-icon.png`
+- Project and achievement images: `public/images/projects/` and `public/images/achievements/`
 
 ## Contact Form Setup
 

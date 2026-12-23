@@ -3,6 +3,7 @@
 import Image from "next/image";
 import { Button } from "@/components/ui/button";
 import { cvPath } from "@/lib/site";
+import portrait from "@/public/images/profile/TEMI-PICTURE.jpg";
 import { Download, ArrowDown } from "lucide-react";
 import { FadeIn } from "@/components/animations/fade-in";
 import { motion } from "framer-motion";
@@ -94,13 +95,12 @@ export function Hero() {
                 <div className="relative w-full h-full rounded-full p-2 glass-pill shadow-2xl border border-white/30 dark:border-white/10 group">
                   <div className="relative w-full h-full rounded-full overflow-hidden">
                     <Image
-                      src="/images/profile/temi2.png"
+                      src={portrait}
                       alt="Omatsola Eyitemi - Media & Communications Specialist"
                       fill
                       className="object-cover transition-transform duration-700 group-hover:scale-105"
-                      style={{ objectPosition: "50% 15%" }}
                       priority
-                      sizes="(max-width: 768px) 256px, (max-width: 1024px) 320px, 380px"
+                      sizes="(min-width: 1024px) 380px, (min-width: 640px) 320px, 256px"
                     />
                   </div>
                 </div>
