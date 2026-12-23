@@ -70,7 +70,7 @@ export function Navbar() {
 
   return (
     <header className="fixed top-4 left-0 right-0 z-50 flex justify-center px-4 pointer-events-none">
-      <nav className="pointer-events-auto bg-background/90 dark:bg-background/95 backdrop-blur-2xl border border-border/60 rounded-full px-4 sm:px-6 py-2.5 shadow-2xl transition-all duration-300 max-w-6xl w-full flex items-center justify-between gap-2 sm:gap-4">
+      <nav className="pointer-events-auto bg-background/90 dark:bg-background/95 backdrop-blur-2xl border border-border/60 rounded-full px-3 sm:px-4 xl:px-6 py-2.5 shadow-2xl transition-all duration-300 max-w-6xl w-full flex items-center justify-between gap-1 sm:gap-2 xl:gap-4">
         {/* Brand Logo / Name */}
         <button
           onClick={() => scrollToSection("home")}
@@ -89,7 +89,7 @@ export function Navbar() {
               <button
                 key={item.id}
                 onClick={() => scrollToSection(item.id)}
-                className={`relative px-2.5 xl:px-3 py-1.5 rounded-full text-[11px] xl:text-xs font-semibold transition-colors focus:outline-none shrink-0 ${
+                className={`relative px-1.5 xl:px-2.5 py-1.5 rounded-full text-[11px] xl:text-xs font-semibold transition-colors focus:outline-none shrink-0 ${
                   isActive 
                     ? "text-white dark:text-white font-bold" 
                     : "text-muted-foreground hover:text-foreground"
@@ -111,7 +111,7 @@ export function Navbar() {
         </div>
 
         {/* Right Actions: Theme Toggle, CV Button & Mobile Toggle */}
-        <div className="flex items-center gap-2 shrink-0">
+        <div className="flex items-center gap-0 min-[360px]:gap-2 shrink-0">
           <ThemeToggle />
           <Button
             asChild
